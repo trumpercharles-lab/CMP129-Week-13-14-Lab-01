@@ -3,6 +3,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ShapesMediaApp",
+      "request": "launch",
+      "mainClass": "ShapesMediaApp",
+      "projectName": "cmp129-week13-14-lab01"
+    },
+    {
+      "type": "java",
       "name": "Run JavaFX",
       "request": "launch",
       "mainClass": "${file}",
