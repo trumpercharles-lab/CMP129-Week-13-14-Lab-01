@@ -4,14 +4,10 @@ import javafx.scene.layout.Pane;
 import javafx.scene.paint.Color;
 import javafx.scene.shape.*;
 import javafx.stage.Stage;
-
 import javafx.scene.media.Media;
 import javafx.scene.media.MediaPlayer;
-
 import javafx.scene.control.*;
-
 import javafx.scene.effect.Glow;
-
 import javafx.scene.layout.VBox;
 
 public class ShapesMediaApp extends Application {
